@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B748E" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="google-site-verification" content="73TnSAtJu51W0Tt2AhpgKCrjZydjDoRP-4I245IA5Zk" />
+  <title>হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা - HSRHM | Hazrat Shahjalal Rah. Hafizia Madrasah - HSRHM</title>
+  <meta name="description" content="সিলেট সদর উপজেলার ১নং জালালাবাদ ইউনিয়নের আলীনগর গ্রামে অবস্থিত একটি অলাভজনক দ্বীনি শিক্ষা প্রতিষ্ঠান। প্রতিষ্ঠাকাল: ১৬ জানুয়ারি, ২০০২।" />
+  <link rel="canonical" href="https://hsrhm.vercel.app/" />
+
+  <!-- Open Graph & Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা  - HSRHM | Hazrat Shahjalal Rah. Hafizia Madrasah  - HSRHM" />
+  <meta property="og:description" content="সিলেট সদর উপজেলার ১নং জালালাবাদ ইউনিয়নের আলীনগর গ্রামে অবস্থিত একটি অলাভজনক দ্বীনি শিক্ষা প্রতিষ্ঠান। প্রতিষ্ঠাকাল: ১৬ জানুয়ারি, ২০০২।" />
+  <meta property="og:url" content="https://hsrhm.vercel.app/" />
+  <meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiByYWxVKjkYhu_vtsQk7wvpdgpdwu8Kx3FSFJlU_P6xQ2JAtmSqMn-qT5a3nyVxBpoTTrVEG6fm3Wqw47f5-b7rrf1rO_qbR5_TiYmbSSTH6QTrt9s71h1lO3ftbKTnZ3mTtvyw1Fr1JFlNKRgsjEXc0F3Jxi5o3mg27ksvj9XCe41_9zJR3Ysj7J94pg/s1200/hsrhm%20(3).jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Browser Tab Favicon -->
+  <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVgvf8IPfYC0kyZolkWc1N-g9RvM1Bdzs-WQZlSFb0WlpkCWo6nyY_AlwRxCVJJl5djABE7AiU3Ms1I-5d4HKWr7DxDQD2EJMxYUtdvmMS6_X-GFjSvP7AF8cxOgwrYpcd_eszw8EISwVXG5RCLuNWlpig9UBxkZAPBTLtUm_70rOqMIPA8rtR7SAyrAY/s320/hsrhm%20logo%20903ieo.jpeg" />
+
+  <!-- Google Fonts: Noto Sans Bengali, Hind Siliguri & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            tealPrimary: '#0B748E',
+            tealLight: '#1386A3',
+            tealDark: '#075565',
+            oliveAccent: '#A8A967',
+            oliveDark: '#7C7E44',
+            surfaceSoft: '#F8FAFC',
+            inkDark: '#0F172A',
+            inkMuted: '#475569'
+          },
+          fontFamily: {
+            bn: ['"Noto Sans Bengali"', '"Hind Siliguri"', 'sans-serif'],
+            en: ['"Inter"', '"Noto Sans Bengali"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Refresh Bug Fix: Force scroll to top (Home) on reload when no #hash is present -->
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    if (!window.location.hash) {
+      window.scrollTo(0, 0);
+    }
+  </script>
+
+  <style>
+    /* Typography & Crisp Bengali Numerals */
+    html[lang="bn"] body {
+      font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+      letter-spacing: normal !important;
+      font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Inter', 'Noto Sans Bengali', sans-serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ==================== HEADER ALIGNMENT & BILINGUAL FIT FIX ==================== */
+    .site-header {
+      min-height: 74px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: #FFFFFF;
+      border-bottom: 1px solid #E2E8F0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 10px 14px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+      text-decoration: none;
+    }
+
+    .header-logo-box {
+      width: 50px;
+      height: 50px;
+      min-width: 50px;
+      border-radius: 50%;
+      border: 2px solid #A8A967;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .header-logo-box img,
+    .hsrhm-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.24);
+      display: block;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      color: #0B748E;
+      margin: 0;
+      word-break: normal;
+      overflow-wrap: break-word;
+      display: block;
+      transition: color 0.2s ease;
+    }
+
+    .brand-group:hover .brand-title {
+      color: #075565;
+    }
+
+    /* Bengali Brand Title Sizing */
+    html[lang="bn"] .brand-title {
+      font-size: 15.5px;
+      line-height: 1.32;
+    }
+
+    /* English Brand Title Sizing: Fits neatly on 2 balanced lines on mobile without touching bottom border */
+    html[lang="en"] .brand-title {
+      font-size: 12.5px;
+      line-height: 1.24;
+      letter-spacing: -0.015em;
+      max-width: 175px;
+    }
+
+    @media (min-width: 768px) {
+      .header-inner {
+        padding: 12px 24px;
+        gap: 16px;
+      }
+      html[lang="bn"] .brand-title {
+        font-size: 18px;
+        line-height: 1.32;
+      }
+      html[lang="en"] .brand-title {
+        font-size: 16px;
+        line-height: 1.28;
+        max-width: none;
+      }
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      background-color: #F1F5F9;
+      border: 1px solid #E2E8F0;
+      border-radius: 9999px;
+      padding: 4px 6px;
+    }
+
+    /* Hero Pill Badge Fix: Prevents top clipping of '১৬' */
+    .hero-badge {
+      line-height: 1.5;
+      overflow: visible;
+      padding: 8px 16px;
+    }
+
+    /* Footer Logo Styling */
+    .hsrhm-footer-logo {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      overflow: hidden;
+      padding: 0;
+      background: #FFFFFF;
+      border: 2px solid #A8A967;
+      flex-shrink: 0;
+    }
+
+    /* Floating Back-to-Top ('↑') Button */
+    #backToTop {
+      position: fixed;
+      bottom: 24px;
+      right: 20px;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #0B748E;
+      color: #FFFFFF;
+      border: 2px solid #A8A967;
+      box-shadow: 0 6px 18px rgba(11, 116, 142, 0.28);
+      z-index: 990;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+    }
+
+    #backToTop.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    #backToTop:hover {
+      background: #075565;
+      transform: translateY(-3px);
+    }
+
+    /* Subtle Geometric Islamic Pattern for Solid Teal Hero */
+    .islamic-pattern {
+      background-color: #0B748E;
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M32 0L64 32L32 64L0 32Z'/%3E%3Ccircle cx='32' cy='32' r='13'/%3E%3Cpath d='M0 0L64 64M64 0L0 64'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8FAFC;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #0B748E;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-surfaceSoft text-inkDark antialiased selection:bg-tealPrimary selection:text-white">
+
+  <!-- ==================== 1. SLIM STICKY HEADER ==================== -->
+  <header id="site-header" class="site-header">
+    <div class="header-inner">
+      
+      <!-- Brand: Circular Zoomed Logo + Balanced Bilingual Institution Title -->
+      <a href="#home" class="brand-group">
+        <div class="header-logo-box">
+          <img
+            src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_bV2CQmKMGczGnZP4NpURnlmLXpkKhGABjZvRO-QaP6HeYfpMh5eEe8KL0BtkwEjhTtaffDXU-QYvcBK5ozjxxxIS__rLFnxYvRrIHaHPfC2rwTe-35Yi2dPMbCz8AWUMbLOx-odCrV39VbEhlZi_HjdyVMmYqFrJ8lFfMbeRDgn5gCTyvHjIlYTwPmI/s320/Hsrhm_logo_86u65.jpeg"
+            alt="HSRHM Logo"
+            referrerpolicy="no-referrer"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="hidden w-full h-full bg-tealPrimary text-white items-center justify-center font-bold text-xs">
+            HSRHM
+          </div>
+        </div>
+        <span
+          class="brand-title"
+          data-bn="হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা"
+          data-en="Hazrat Shahjalal Rah. Hafizia Madrasah"
+        >
+          হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-5 text-[15px] font-medium text-inkMuted">
+        <a href="#home" class="hover:text-tealPrimary transition-colors" data-bn="হোম" data-en="Home">হোম</a>
+        <a href="#about" class="hover:text-tealPrimary transition-colors" data-bn="পরিচিতি" data-en="About">পরিচিতি</a>
+        <a href="#education" class="hover:text-tealPrimary transition-colors" data-bn="শিক্ষা" data-en="Education">শিক্ষা</a>
+        <a href="#teachers" class="hover:text-tealPrimary transition-colors" data-bn="শিক্ষক" data-en="Teachers">শিক্ষক</a>
+        <a href="#notice" class="hover:text-tealPrimary transition-colors" data-bn="নোটিশ" data-en="Notice">নোটিশ</a>
+        <a href="#gallery" class="hover:text-tealPrimary transition-colors" data-bn="গ্যালারি" data-en="Gallery">গ্যালারি</a>
+        <a href="#contact" class="hover:text-tealPrimary transition-colors" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
+      </nav>
+
+      <!-- Right Controls: Compact Pill Language Switcher & 40x40 Mobile Drawer Button -->
+      <div class="header-actions">
+        <div class="lang-pill" role="group" aria-label="Language Switcher">
+          <span class="pl-1.5 pr-1 text-tealPrimary text-xs sm:text-sm" aria-hidden="true">
+            <i class="fa-solid fa-globe"></i>
+          </span>
+          <button
+            type="button"
+            id="btn-lang-bn"
+            onclick="setLanguage('bn')"
+            class="px-2 sm:px-2.5 py-1 rounded-full text-xs font-semibold bg-tealPrimary text-white transition-all cursor-pointer"
+          >
+            বাংলা
+          </button>
+          <button
+            type="button"
+            id="btn-lang-en"
+            onclick="setLanguage('en')"
+            class="px-2 sm:px-2.5 py-1 rounded-full text-xs font-semibold text-inkMuted hover:text-inkDark transition-all cursor-pointer"
+          >
+            EN
+          </button>
+        </div>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          onclick="toggleMobileMenu()"
+          aria-label="Open Navigation Menu"
+          class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200/80 border border-slate-200 flex items-center justify-center text-tealPrimary transition-colors cursor-pointer shrink-0"
+        >
+          <i class="fa-solid fa-bars text-base" id="mobile-menu-icon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 shadow-lg">
+      <div class="flex flex-col space-y-1.5 text-base font-medium text-inkDark">
+        <a href="#home" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100 hover:text-tealPrimary transition-colors" data-bn="হোম" data-en="Home">হোম</a>
+        <a href="#about" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100 hover:text-tealPrimary transition-colors" data-bn="পরিচিতি" data-en="About">পরিচিতি</a>
+        <a href="#education" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100 hover:text-tealPrimary transition-colors" data-bn="শিক্ষা ও কার্যক্রম" data-en="Education">শিক্ষা ও কার্যক্রম</a>
+        <a href="#teachers" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100 hover:text-tealPrimary transition-colors" data-bn="সম্মানিত শিক্ষকবৃন্দ" data-en="Teachers">সম্মানিত শিক্ষকবৃন্দ</a>
+        <a href="#notice" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100 hover:text-tealPrimary transition-colors" data-bn="নোটিশ বোর্ড" data-en="Notice Board">নোটিশ বোর্ড</a>
+        <a href="#gallery" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100 hover:text-tealPrimary transition-colors" data-bn="ফটো গ্যালারি" data-en="Gallery">ফটো গ্যালারি</a>
+        <a href="#contact" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl bg-tealPrimary text-white text-center font-semibold mt-2" data-bn="যোগাযোগ করুন" data-en="Contact Us">যোগাযোগ করুন</a>
+        <a href="https://erp-hsrhm.vercel.app" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl bg-oliveAccent/20 border border-oliveAccent text-tealDark text-center font-semibold inline-flex items-center justify-center gap-2 mt-1">
+          <i class="fa-solid fa-lock text-xs"></i>
+          <span data-bn="অ্যাডমিন / ERP লগইন" data-en="Admin / ERP Login">অ্যাডমিন / ERP লগইন</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. COMPACT HERO & STATS BAR ==================== -->
+  <section id="home" class="islamic-pattern text-white pt-8 pb-20 sm:pt-12 sm:pb-24 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        
+        <!-- Hero Text Column -->
+        <div class="lg:col-span-7 text-left">
+          <!-- Single-Line Pill Badge (#1386A3) -->
+          <div class="hero-badge inline-flex items-center gap-2 bg-tealLight border border-white/20 rounded-full text-xs sm:text-sm font-medium text-white mb-5 shadow-xs">
+            <span class="w-5 h-5 rounded-full bg-oliveAccent text-inkDark flex items-center justify-center text-[11px] shrink-0">
+              <i class="fa-solid fa-mosque"></i>
+            </span>
+            <span data-bn="প্রতিষ্ঠাকাল: ১৬ জানুয়ারি, ২০০২ • অলাভজনক প্রতিষ্ঠান" data-en="Est. 16 January 2002 • Non-Profit Institution">
+              প্রতিষ্ঠাকাল: ১৬ জানুয়ারি, ২০০২ • অলাভজনক প্রতিষ্ঠান
+            </span>
+          </div>
+
+          <!-- Bold Main H1 -->
+          <h1
+            class="text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.28] text-white mb-3"
+            data-bn="হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা"
+            data-en="Hazrat Shahjalal Rah. Hafizia Madrasah - HSRHM"
+          >
+            হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা - HSRHM
+          </h1>
+
+          <!-- Location Line with Olive Pin Icon -->
+          <p class="flex items-center gap-2 text-oliveAccent font-semibold text-base sm:text-lg leading-normal mb-4">
+            <i class="fa-solid fa-location-dot shrink-0"></i>
+            <span data-bn="আলীনগর, ১নং জালালাবাদ, সিলেট সদর" data-en="Alinagar, 1 No. Jalalabad, Sylhet Sadar">
+              আলীনগর, ১নং জালালাবাদ, সিলেট সদর
+            </span>
+          </p>
+
+          <!-- Short 2-Line Description -->
+          <p
+            class="text-white/90 text-base sm:text-lg leading-relaxed mb-7 max-w-xl"
+            data-bn="পবিত্র কুরআন শিক্ষা ও হিফজুল কুরআন প্রসারে নিবেদিত একটি বিশ্বস্ত দ্বীনি শিক্ষা প্রতিষ্ঠান।"
+            data-en="A trusted Islamic educational institution dedicated to Quranic learning and Hifz-ul-Quran."
+          >
+            পবিত্র কুরআন শিক্ষা ও হিফজুল কুরআন প্রসারে নিবেদিত একটি বিশ্বস্ত দ্বীনি শিক্ষা প্রতিষ্ঠান।
+          </p>
+
+          <!-- Two Solid CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-3.5">
+            <a
+              href="#about"
+              class="inline-flex items-center justify-center gap-2 bg-oliveAccent hover:bg-[#979856] text-inkDark font-bold px-6 py-3.5 rounded-xl transition-colors shadow-xs text-base"
+            >
+              <span data-bn="আমাদের সম্পর্কে জানুন" data-en="About Our Madrasah">আমাদের সম্পর্কে জানুন</span>
+              <i class="fa-solid fa-arrow-right text-sm"></i>
+            </a>
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center gap-2 bg-tealLight hover:bg-tealDark border border-white/25 text-white font-semibold px-6 py-3.5 rounded-xl transition-colors text-base"
+            >
+              <i class="fa-solid fa-phone text-sm"></i>
+              <span data-bn="যোগাযোগ করুন" data-en="Contact Us">যোগাযোগ করুন</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Campus Photo Column (High-Res /s1200/) -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl border-4 border-oliveAccent/80 bg-tealDark overflow-hidden shadow-xl">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiByYWxVKjkYhu_vtsQk7wvpdgpdwu8Kx3FSFJlU_P6xQ2JAtmSqMn-qT5a3nyVxBpoTTrVEG6fm3Wqw47f5-b7rrf1rO_qbR5_TiYmbSSTH6QTrt9s71h1lO3ftbKTnZ3mTtvyw1Fr1JFlNKRgsjEXc0F3Jxi5o3mg27ksvj9XCe41_9zJR3Ysj7J94pg/s1200/hsrhm%20(3).jpeg"
+              alt="হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা প্রাঙ্গণ"
+              referrerpolicy="no-referrer"
+              class="w-full h-60 sm:h-72 object-cover block"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Compact 3-Stat Strip Right Below Hero -->
+  <section aria-label="Institutional Stats" class="px-4 sm:px-6 -mt-10 sm:-mt-12 relative z-10">
+    <div class="max-w-5xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-md p-5 sm:p-6">
+      <div class="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-slate-200">
+        
+        <!-- Stat 1 -->
+        <div class="py-3 sm:py-1 sm:px-6 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-tealPrimary/10 text-tealPrimary flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+          <div>
+            <div class="text-lg sm:text-xl font-bold text-inkDark leading-normal" data-bn="২০০২" data-en="2002">
+              ২০০২
+            </div>
+            <div class="text-sm font-medium text-inkMuted" data-bn="প্রতিষ্ঠাকাল" data-en="Established">
+              প্রতিষ্ঠাকাল
+            </div>
+          </div>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="py-3 sm:py-1 sm:px-6 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-oliveAccent/20 text-oliveDark flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-user-graduate"></i>
+          </div>
+          <div>
+            <div class="text-lg sm:text-xl font-bold text-inkDark leading-normal" data-bn="প্রায় ৫০+" data-en="Approx. 50+">
+              ৫০+
+            </div>
+            <div class="text-sm font-medium text-inkMuted" data-bn="অধ্যয়নরত শিক্ষার্থী" data-en="Students">
+              অধ্যয়নরত শিক্ষার্থী
+            </div>
+          </div>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="py-3 sm:py-1 sm:px-6 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-tealPrimary/10 text-tealPrimary flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-chalkboard-user"></i>
+          </div>
+          <div>
+            <div class="text-lg sm:text-xl font-bold text-inkDark leading-normal" data-bn="২ জন" data-en="2">
+              ২ জন
+            </div>
+            <div class="text-sm font-medium text-inkMuted" data-bn="শিক্ষকবৃন্দ" data-en="Teachers">
+              শিক্ষকবৃন্দ
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. ABOUT SECTION (#about) ==================== -->
+  <section id="about" class="py-16 sm:py-20 px-4 sm:px-6 reveal-item">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        
+        <!-- About Photo (High-Res /s1200/) -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white p-2">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9MN66qeUhg3uOuhSAo6K-T0TXdN6aMJKQqh9bp8gHphdPUbgrEiFZQ_Ty9vktfLIJYH9O5JGQy62H139vyRe8NOxldln9DZY3lVgZW9PCO4vwkcjb_onGEDFhD-KKSfTBBFxc2492Dd5nJay8OOJmaR8MlcNAYAMmqWiq23OZAvnoKC_rbUdX_hFeKPg/s1200/hsrhm%20(1).jpeg"
+              alt="হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা ভবন"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              class="w-full h-64 sm:h-80 object-cover rounded-xl block"
+            />
+          </div>
+        </div>
+
+        <!-- Official About Text -->
+        <div class="lg:col-span-7 order-1 lg:order-2">
+          <div class="inline-flex items-center gap-2 bg-tealPrimary/10 text-tealPrimary px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-3">
+            <i class="fa-solid fa-building-columns"></i>
+            <span data-bn="মাদ্রাসা সম্পর্কে" data-en="About Our Madrasah">মাদ্রাসা সম্পর্কে</span>
+          </div>
+
+          <h2
+            class="text-2xl sm:text-3xl font-bold text-inkDark mb-5 leading-snug"
+            data-bn="পবিত্র কুরআন হিফয ও শিক্ষার এক বিশ্বস্ত বিদ্যাপীঠ"
+            data-en="A Trusted Institution for Quranic Memorization & Education"
+          >
+            পবিত্র কুরআন হিফয ও শিক্ষার এক বিশ্বস্ত বিদ্যাপীঠ
+          </h2>
+
+          <p
+            class="text-inkMuted text-[15.5px] sm:text-base leading-relaxed mb-5"
+            data-bn="হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা (HSRHM) ১৬ জানুয়ারি, ২০০২ সালে মরহুম আলহাজ্ব নুরুল হক কর্তৃক প্রতিষ্ঠিত হয়। সিলেট সদর উপজেলার ১নং জালালাবাদ ইউনিয়নের আলীনগর গ্রামে অবস্থিত এই প্রতিষ্ঠানটি শুরু থেকেই একটি অলাভজনক হাফিজিয়া মাদ্রাসা হিসেবে পরিচালিত হয়ে আসছে। আমাদের মূল লক্ষ্য ও উদ্দেশ্য হলো সমাজের প্রতিটি স্তরের শিক্ষার্থীদের জন্য সহীহ ও শুদ্ধভাবে পবিত্র কুরআন শিক্ষা এবং হিফজুল কুরআনের সুযোগ নিশ্চিত করা, যাতে তারা নৈতিক ও আদর্শ মানুষ হিসেবে গড়ে উঠতে পারে।"
+            data-en="Hazrat Shahjalal Rah. Hafizia Madrasah (HSRHM) was established on 16 January, 2002 by Alhaz Nurul Hoque (Late) in Alinagar, 1 No. Jalalabad Union, Sylhet Sadar. Operated from the beginning as a non-profit Hafizia Madrasah, our core mission is to ensure authentic Quranic education and Hifz-ul-Quran opportunities for students from all walks of life, helping them grow into moral and exemplary individuals."
+          >
+            হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা (HSRHM) ১৬ জানুয়ারি, ২০০২ সালে মরহুম আলহাজ্ব নুরুল হক কর্তৃক প্রতিষ্ঠিত হয়। সিলেট সদর উপজেলার ১নং জালালাবাদ ইউনিয়নের আলীনগর গ্রামে অবস্থিত এই প্রতিষ্ঠানটি শুরু থেকেই একটি অলাভজনক হাফিজিয়া মাদ্রাসা হিসেবে পরিচালিত হয়ে আসছে। আমাদের মূল লক্ষ্য ও উদ্দেশ্য হলো সমাজের প্রতিটি স্তরের শিক্ষার্থীদের জন্য সহীহ ও শুদ্ধভাবে পবিত্র কুরআন শিক্ষা এবং হিফজুল কুরআনের সুযোগ নিশ্চিত করা, যাতে তারা নৈতিক ও আদর্শ মানুষ হিসেবে গড়ে উঠতে পারে।
+          </p>
+
+          <div class="p-4 rounded-xl bg-white border-l-4 border-oliveAccent text-inkDark/90 text-sm sm:text-[15px] leading-relaxed shadow-2xs">
+            <span
+              data-bn="প্রবাসী বাংলাদেশি, স্থানীয় শুভাকাঙ্ক্ষী ও ধর্মপ্রাণ কমিউনিটির আন্তরিক সহযোগিতায় মাদ্রাসার এই দ্বীনি শিক্ষা কার্যক্রম পরিচালিত হচ্ছে।"
+              data-en="Our educational activities are sustained through the sincere cooperation of expatriate Bangladeshis, local well-wishers, and community members."
+            >
+              প্রবাসী বাংলাদেশি, স্থানীয় শুভাকাঙ্ক্ষী ও ধর্মপ্রাণ কমিউনিটির আন্তরিক সহযোগিতায় মাদ্রাসার এই দ্বীনি শিক্ষা কার্যক্রম পরিচালিত হচ্ছে।
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. EDUCATION & ACTIVITIES (#education) ==================== -->
+  <section id="education" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-slate-200/80 reveal-item">
+    <div class="max-w-5xl mx-auto">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 bg-tealPrimary/10 text-tealPrimary px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-3">
+          <i class="fa-solid fa-book-quran"></i>
+          <span data-bn="শিক্ষা ও কার্যক্রম" data-en="Education & Activities">শিক্ষা ও কার্যক্রম</span>
+        </div>
+        <h2
+          class="text-2xl sm:text-3xl font-bold text-inkDark"
+          data-bn="চলমান শিক্ষা ও দ্বীনি কার্যক্রম"
+          data-en="Ongoing Educational & Islamic Activities"
+        >
+          চলমান শিক্ষা ও দ্বীনি কার্যক্রম
+        </h2>
+      </div>
+
+      <!-- 4 Solid Modern Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="bg-surfaceSoft rounded-2xl border border-slate-200 border-t-4 border-t-tealPrimary p-6 hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-tealPrimary text-white flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <h3 class="text-xl font-bold text-inkDark mb-2" data-bn="হিফজুল কুরআন বিভাগ" data-en="Hifzul Quran Department">
+            হিফজুল কুরআন বিভাগ
+          </h3>
+          <p
+            class="text-inkMuted text-[15px] leading-relaxed"
+            data-bn="দক্ষ ও অভিজ্ঞ হাফেজ ওস্তাদগণের নিবিড় তত্ত্বাবধানে তাজবিদসহ সহীহ-শুদ্ধভাবে সম্পূর্ণ পবিত্র কুরআনুল কারীম হিফজ (মুখস্থ) করানোর সুব্যবস্থা।"
+            data-en="Complete memorization (Hifz) of the Holy Quran with proper Tajweed under the close supervision of skilled and experienced Hafez teachers."
+          >
+            দক্ষ ও অভিজ্ঞ হাফেজ ওস্তাদগণের নিবিড় তত্ত্বাবধানে তাজবিদসহ সহীহ-শুদ্ধভাবে সম্পূর্ণ পবিত্র কুরআনুল কারীম হিফজ (মুখস্থ) করানোর সুব্যবস্থা।
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-surfaceSoft rounded-2xl border border-slate-200 border-t-4 border-t-oliveAccent p-6 hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-oliveAccent text-inkDark flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-quran"></i>
+          </div>
+          <h3 class="text-xl font-bold text-inkDark mb-2" data-bn="বিশুদ্ধ কুরআন ও তাজবিদ শিক্ষা" data-en="Pure Quran & Tajweed Learning">
+            বিশুদ্ধ কুরআন ও তাজবিদ শিক্ষা
+          </h3>
+          <p
+            class="text-inkMuted text-[15px] leading-relaxed"
+            data-bn="প্রাথমিক স্তর থেকে নাজেরা ও তাজবিদসহ বিশুদ্ধ উচ্চারণে পবিত্র কুরআন তিলাওয়াত অনুশীলনের নিয়মিত পাঠদান।"
+            data-en="Regular instruction from beginner level through Nazera and Tajweed to ensure accurate pronunciation and fluent Quran recitation."
+          >
+            প্রাথমিক স্তর থেকে নাজেরা ও তাজবিদসহ বিশুদ্ধ উচ্চারণে পবিত্র কুরআন তিলাওয়াত অনুশীলনের নিয়মিত পাঠদান।
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-surfaceSoft rounded-2xl border border-slate-200 border-t-4 border-t-tealPrimary p-6 hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-tealPrimary text-white flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-mosque"></i>
+          </div>
+          <h3 class="text-xl font-bold text-inkDark mb-2" data-bn="ইসলামিক শিক্ষা ও আদব" data-en="Islamic Learning & Etiquette">
+            ইসলামিক শিক্ষা ও আদব
+          </h3>
+          <p
+            class="text-inkMuted text-[15px] leading-relaxed"
+            data-bn="দৈনন্দিন মাসনুন দোয়া, প্রয়োজনীয় মাসআলা-মাসায়েল, নামাজ শিক্ষা এবং ইসলামিক আদব-কায়দা অনুশীলন।"
+            data-en="Daily Masnoon Duas, essential Islamic rulings (Masail), Salah training, and practicing everyday Islamic manners and etiquette."
+          >
+            দৈনন্দিন মাসনুন দোয়া, প্রয়োজনীয় মাসআলা-মাসায়েল, নামাজ শিক্ষা এবং ইসলামিক আদব-কায়দা অনুশীলন।
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-surfaceSoft rounded-2xl border border-slate-200 border-t-4 border-t-oliveAccent p-6 hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-oliveAccent text-inkDark flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-user-shield"></i>
+          </div>
+          <h3 class="text-xl font-bold text-inkDark mb-2" data-bn="নৈতিক ও চরিত্র গঠন" data-en="Moral & Character Development">
+            নৈতিক ও চরিত্র গঠন
+          </h3>
+          <p
+            class="text-inkMuted text-[15px] leading-relaxed"
+            data-bn="শিক্ষার্থীদের শৃঙ্খলা, সততা, গুরুজনদের প্রতি সম্মান ও আদর্শ চরিত্র গঠনে নিবিড় পরিচর্যা।"
+            data-en="Dedicated mentoring to cultivate discipline, honesty, respect for elders, and strong moral character among students."
+          >
+            শিক্ষার্থীদের শৃঙ্খলা, সততা, গুরুজনদের প্রতি সম্মান ও আদর্শ চরিত্র গঠনে নিবিড় পরিচর্যা।
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. TEACHERS SECTION (#teachers) ==================== -->
+  <section id="teachers" class="py-16 sm:py-20 px-4 sm:px-6 reveal-item">
+    <div class="max-w-5xl mx-auto">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 bg-tealPrimary/10 text-tealPrimary px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-3">
+          <i class="fa-solid fa-chalkboard-teacher"></i>
+          <span data-bn="শিক্ষকমণ্ডলী" data-en="Our Teachers">শিক্ষকমণ্ডলী</span>
+        </div>
+        <h2
+          class="text-2xl sm:text-3xl font-bold text-inkDark"
+          data-bn="সম্মানিত শিক্ষকবৃন্দ"
+          data-en="Respected Teachers"
+        >
+          সম্মানিত শিক্ষকবৃন্দ
+        </h2>
+      </div>
+
+      <!-- 2-Column Responsive Grid (1 Column on Mobile, High-Res /s1200/) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+        
+        <!-- Teacher Card 1 -->
+        <article class="bg-white rounded-2xl border border-slate-200 border-t-4 border-t-tealPrimary overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
+          <div class="w-full h-72 sm:h-80 bg-slate-100 overflow-hidden">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhO6l1YDSQGh-39T0Y-6iUU6-WIaLxa_hXZ3jbWLmYmIb25ir2VNgRPr5uVjCw2vMujOPG5asNE5sxMLzrY1ilQwaYJDnLhEx5MXNuJtZpApy-jqNa7iSKKVG7p8-xciCfzg6tpzJDamYT8ehuKw9ugzJi0xED3rrGvPc8VAxJK1ydh2rJ2Y2F5H2m9iXo/s1200/HSRHM_Principal.jpeg"
+              alt="হাফেজ শাকির আহমেদ - প্রধান শিক্ষক"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              style="object-fit: cover; object-position: center top;"
+              class="w-full h-full block"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <span
+              class="inline-block self-start bg-oliveAccent/20 text-oliveDark text-xs sm:text-sm font-semibold px-3 py-1 rounded-lg mb-3"
+              data-bn="প্রধান শিক্ষক"
+              data-en="Head Teacher"
+            >
+              প্রধান শিক্ষক
+            </span>
+            <h3
+              class="text-xl font-bold text-inkDark mb-2.5"
+              data-bn="হাফেজ শাকির আহমেদ"
+              data-en="Hafez Shakir Ahmed"
+            >
+              হাফেজ শাকির আহমেদ
+            </h3>
+            <p
+              class="text-inkMuted text-[15px] leading-relaxed"
+              data-bn="হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসার প্রধান শিক্ষক হিসেবে দায়িত্ব পালন করছেন। তিনি অত্যন্ত যত্ন ও শৃঙ্খলার সঙ্গে শিক্ষার্থীদের সহিহ-শুদ্ধ তাজবিদসহ পবিত্র কুরআনুল কারিম শিক্ষা প্রদান করেন। পাশাপাশি শিক্ষার্থীদের নৈতিক ও আদর্শিক চরিত্র গঠনে নিয়মিত দিকনির্দেশনা দিয়ে আসছেন।"
+              data-en="Serves as the Head Teacher of Hazrat Shahjalal Rah. Hafizia Madrasah. He teaches the Holy Quran with accurate Tajweed to students with utmost care and discipline, while regularly guiding them in moral and character development."
+            >
+              হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসার প্রধান শিক্ষক হিসেবে দায়িত্ব পালন করছেন। তিনি অত্যন্ত যত্ন ও শৃঙ্খলার সঙ্গে শিক্ষার্থীদের সহিহ-শুদ্ধ তাজবিদসহ পবিত্র কুরআনুল কারিম শিক্ষা প্রদান করেন। পাশাপাশি শিক্ষার্থীদের নৈতিক ও আদর্শিক চরিত্র গঠনে নিয়মিত দিকনির্দেশনা দিয়ে আসছেন।
+            </p>
+          </div>
+        </article>
+
+        <!-- Teacher Card 2 -->
+        <article class="bg-white rounded-2xl border border-slate-200 border-t-4 border-t-oliveAccent overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
+          <div class="w-full h-72 sm:h-80 bg-slate-100 overflow-hidden">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZbWrn5Kug0_Pc89Z6-gk26P2jFUQAVfex1IVcqJBcJVjaIN4SGNxVvpB_kzaBc-eqYaRZKjL4anaJ-OtDAG4wAwMBrAKaW0E4TPnJTFwPrLu8Hmlelc6F0332jhIIDsCy0k9yqv1CLQjiP8aq547s1cnATVBI0EFptLlEdDay-G5yq1_imyCFQEUgLCY/s1200/hsrhm_assistance_teacher.jpeg"
+              alt="হাফেজ আব্দুল বাসিত - সহকারী শিক্ষক"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              style="object-fit: cover; object-position: center top;"
+              class="w-full h-full block"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <span
+              class="inline-block self-start bg-tealPrimary/10 text-tealPrimary text-xs sm:text-sm font-semibold px-3 py-1 rounded-lg mb-3"
+              data-bn="সহকারী শিক্ষক"
+              data-en="Assistant Teacher"
+            >
+              সহকারী শিক্ষক
+            </span>
+            <h3
+              class="text-xl font-bold text-inkDark mb-2.5"
+              data-bn="হাফেজ আব্দুল বাসিত"
+              data-en="Hafez Abdul Basit"
+            >
+              হাফেজ আব্দুল বাসিত
+            </h3>
+            <p
+              class="text-inkMuted text-[15px] leading-relaxed"
+              data-bn="তিনি মাদ্রাসার সহকারী শিক্ষক হিসেবে দায়িত্ব পালন করছেন। শিক্ষার্থীদের সহজ ও সুন্দরভাবে কুরআন হিফজ ও পাঠদান এবং দৈনন্দিন জীবনে ইসলামিক আদব-কায়দা অনুশীলনে তিনি নিষ্ঠা ও আন্তরিকতার সঙ্গে কাজ করে যাচ্ছেন।"
+              data-en="Serves as the Assistant Teacher at the madrasah. He works with sincerity and dedication in helping students memorize and recite the Holy Quran smoothly, as well as practicing daily Islamic etiquette."
+            >
+              তিনি মাদ্রাসার সহকারী শিক্ষক হিসেবে দায়িত্ব পালন করছেন। শিক্ষার্থীদের সহজ ও সুন্দরভাবে কুরআন হিফজ ও পাঠদান এবং দৈনন্দিন জীবনে ইসলামিক আদব-কায়দা অনুশীলনে তিনি নিষ্ঠা ও আন্তরিকতার সঙ্গে কাজ করে যাচ্ছেন।
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. FOUNDER SECTION (#founder) ==================== -->
+  <section id="founder" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-slate-200/80 reveal-item">
+    <div class="max-w-5xl mx-auto">
+      
+      <!-- Centered Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <div class="inline-flex items-center gap-2 bg-oliveAccent/20 text-oliveDark px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-3">
+          <i class="fa-solid fa-heart"></i>
+          <span data-bn="প্রতিষ্ঠাতার স্মরণে" data-en="In Honour of Their Legacy">প্রতিষ্ঠাতার স্মরণে</span>
+        </div>
+        <h2
+          class="text-2xl sm:text-3xl font-bold text-inkDark"
+          data-bn="তাঁর অমর কীর্তির প্রতি শ্রদ্ধাঞ্জলি"
+          data-en="Tribute to His Immortal Legacy"
+        >
+          তাঁর অমর কীর্তির প্রতি শ্রদ্ধাঞ্জলি
+        </h2>
+      </div>
+
+      <!-- Centered White Card -->
+      <div style="max-width: 680px; margin: 0 auto; background: #FFFFFF; border-radius: 20px; border: 1px solid #E2E8F0; box-shadow: 0 8px 30px rgba(15,23,42,0.06); padding: 28px 24px;">
+        
+        <!-- Full Uncropped Portrait Container with Thin Olive Border (High-Res /s1200/) -->
+        <div style="max-width: 340px; margin: 0 auto 24px auto; border-radius: 14px; border: 2px solid #A8A967; overflow: hidden; background: #E6EEF2;">
+          <img
+            src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh60yJHBwqC51jnSUk_kaH27FYSXui3gd9pEk7BLtByzcr1OmX3D-5mOs-MWLpb_2Tp4kLjGRLkgHj3-cvr87DoUZh9VwTdm7zaa5gnJCUt_vKXhtRhd5aHYfor179j_vYU5N6NB3Dp3IspMlT6n_a8gKZlV_ca7jDQaDTuw_oB-XoWX7XoTLz_8AJLtLM/s1200/Nurul%20Hoque%20photo%20239wpoed333.jpeg"
+            alt="মরহুম আলহাজ্ব নুরুল হক"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            style="width: 100%; height: auto; display: block;"
+          />
+        </div>
+
+        <!-- Editorial Blockquote with Left Vertical Olive Border -->
+        <blockquote
+          style="border-left: 3.5px solid #A8A967; padding-left: 16px; margin: 0 0 20px 0; font-style: italic; font-size: 18px; line-height: 1.7; color: #1E293B; font-weight: 600;"
+          data-bn="“পবিত্র কুরআনের আলো সমাজের প্রতিটি ঘরে পৌঁছে দেওয়ার মহান ব্রত নিয়ে তিনি এই দ্বীনি প্রতিষ্ঠানের ভিত্তিপ্রস্তর স্থাপন করেছিলেন।”"
+          data-en="“With the noble vow of bringing the light of the Holy Quran to every home in the community, he laid the foundation stone of this Islamic institution.”"
+        >
+          “পবিত্র কুরআনের আলো সমাজের প্রতিটি ঘরে পৌঁছে দেওয়ার মহান ব্রত নিয়ে তিনি এই দ্বীনি প্রতিষ্ঠানের ভিত্তিপ্রস্তর স্থাপন করেছিলেন।”
+        </blockquote>
+
+        <!-- Narrative Paragraph -->
+        <p
+          style="font-size: 15.5px; line-height: 1.8; color: #475569; margin: 0 0 20px 0;"
+          data-bn="মরহুম আলহাজ্ব নুরুল হক ১৬ জানুয়ারি ২০০২ সালে এলাকায় পবিত্র কুরআন শিক্ষা বিস্তারের লক্ষ্যে হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা প্রতিষ্ঠা করেন। দ্বীনি শিক্ষার প্রতি তাঁর গভীর ভালোবাসা, দূরদর্শিতা ও নিঃস্বার্থ অবদানের ফলে অসংখ্য শিক্ষার্থী আজ পবিত্র কুরআনের আলোয় আলোকিত হওয়ার সুযোগ পাচ্ছে। আল্লাহ তাআলা তাঁর এই মহৎ কর্মকে কবুল করুন এবং তাঁকে জান্নাতুল ফেরদাউস দান করুন।"
+          data-en="Alhaz Nurul Hoque (Late) founded Hazrat Shahjalal Rah. Hafizia Madrasah on 16 January 2002 with the aim of spreading Holy Quran education in the area. Through his deep devotion to Islamic education, foresight, and selfless contribution, countless students today receive the opportunity to be enlightened by the Holy Quran. May Almighty Allah accept this noble deed and grant him Jannatul Firdaus."
+        >
+          মরহুম আলহাজ্ব নুরুল হক ১৬ জানুয়ারি ২০০২ সালে এলাকায় পবিত্র কুরআন শিক্ষা বিস্তারের লক্ষ্যে হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা প্রতিষ্ঠা করেন। দ্বীনি শিক্ষার প্রতি তাঁর গভীর ভালোবাসা, দূরদর্শিতা ও নিঃস্বার্থ অবদানের ফলে অসংখ্য শিক্ষার্থী আজ পবিত্র কুরআনের আলোয় আলোকিত হওয়ার সুযোগ পাচ্ছে। আল্লাহ তাআলা তাঁর এই মহৎ কর্মকে কবুল করুন এবং তাঁকে জান্নাতুল ফেরদাউস দান করুন।
+        </p>
+
+        <!-- Card Bottom Signature Block -->
+        <div style="border-top: 1px solid #E2E8F0; padding-top: 16px;">
+          <div
+            class="text-lg sm:text-xl font-bold text-tealPrimary"
+            data-bn="মরহুম আলহাজ্ব নুরুল হক"
+            data-en="Alhaz Nurul Hoque (Late)"
+          >
+            মরহুম আলহাজ্ব নুরুল হক
+          </div>
+          <div
+            class="text-sm text-inkMuted font-medium"
+            data-bn="প্রতিষ্ঠাতা, হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা"
+            data-en="Founder, Hazrat Shahjalal Rah. Hafizia Madrasah"
+          >
+            প্রতিষ্ঠাতা, হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 7. EMPTY NOTICE BOARD (#notice) & 2-COLUMN PHOTO GALLERY (#gallery) ==================== -->
+  <section class="py-16 sm:py-20 px-4 sm:px-6 reveal-item">
+    <div class="max-w-5xl mx-auto space-y-20">
+      
+      <!-- Part A: Empty Notice Board -->
+      <div id="notice">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <div class="inline-flex items-center gap-2 bg-tealPrimary/10 text-tealPrimary px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-3">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span data-bn="নোটিশ ও ঘোষণা" data-en="Notices & Announcements">নোটিশ ও ঘোষণা</span>
+          </div>
+          <h2
+            class="text-2xl sm:text-3xl font-bold text-inkDark"
+            data-bn="প্রাতিষ্ঠানিক নোটিশ বোর্ড"
+            data-en="Institutional Notice Board"
+          >
+            প্রাতিষ্ঠানিক নোটিশ বোর্ড
+          </h2>
+        </div>
+
+        <!-- Olive Dashed Empty State Box -->
+        <div class="max-w-3xl mx-auto rounded-2xl border-2 border-dashed border-oliveAccent bg-white p-8 sm:p-10 text-center shadow-2xs">
+          <div class="w-14 h-14 rounded-full bg-tealPrimary text-white flex items-center justify-center text-xl mx-auto mb-4">
+            <i class="fa-solid fa-bell"></i>
+          </div>
+          <p
+            class="text-inkMuted font-medium text-base sm:text-lg"
+            data-bn="বর্তমানে কোনো নতুন নোটিশ নেই। নতুন বিজ্ঞপ্তি এখানে প্রকাশ করা হবে।"
+            data-en="There are currently no new notices. New announcements will be published here."
+          >
+            বর্তমানে কোনো নতুন নোটিশ নেই। নতুন বিজ্ঞপ্তি এখানে প্রকাশ করা হবে।
+          </p>
+        </div>
+      </div>
+
+      <!-- Part B: 2-Column Photo Gallery (5 Unique High-Res Images /s1200/, ZERO Captions/Titles) -->
+      <div id="gallery">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <div class="inline-flex items-center gap-2 bg-tealPrimary/10 text-tealPrimary px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-3">
+            <i class="fa-solid fa-images"></i>
+            <span data-bn="ফটো গ্যালারি" data-en="Photo Gallery">ফটো গ্যালারি</span>
+          </div>
+          <h2
+            class="text-2xl sm:text-3xl font-bold text-inkDark"
+            data-bn="ছবিসমূহ ও মাদ্রাসা প্রাঙ্গণ"
+            data-en="Campus & Student Moments"
+          >
+            ছবিসমূহ ও মাদ্রাসা প্রাঙ্গণ
+          </h2>
+        </div>
+
+        <!-- 2-Column Mobile / 3-Column Desktop Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-3.5 sm:gap-5">
+          <button
+            type="button"
+            onclick="openLightbox(0)"
+            aria-label="Gallery image 1"
+            class="group relative aspect-4/3 rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 shadow-xs cursor-pointer focus:outline-none focus:ring-2 focus:ring-tealPrimary"
+          >
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw-OraDypWSo2pDoFqJ7xEbZ3Xry1pL31LjGzr2I9i79FnR7rYyippfwAHzVgnmqkwfGt3a0iMR9jGYWZFad2-FhN_Gjt8sB4_KfYOSHUQN9oxWIO0vo_-JP7nymqRHjEzIxOwW16m_qaeqa4UBiaH_JmlQan8YBvyDkSXltvL_A9JW2ZYbKVi_mqtTbo/s1200/hsrhm%20(2).jpeg"
+              alt="HSRHM Gallery 1"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <span class="absolute inset-0 bg-tealDark/0 group-hover:bg-tealDark/20 transition-colors flex items-center justify-center">
+              <i class="fa-solid fa-magnifying-glass-plus text-white text-xl opacity-0 group-hover:opacity-100 transition-opacity"></i>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onclick="openLightbox(1)"
+            aria-label="Gallery image 2"
+            class="group relative aspect-4/3 rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 shadow-xs cursor-pointer focus:outline-none focus:ring-2 focus:ring-tealPrimary"
+          >
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA7DwpXzdGNcHYrlePY1dPQBF9ZrUtbwiIdyg7n31uA5JUKWaGj5gvu-8KEWSOREet4fWUHq2lG0WYrFP_L1XKOwxkgVRVzkNzlflSrWAcqajfXTeHEYG_W9GrwyI3iqsEwXTLeujKpu7QhXuOvZ_yMNkHWtdN2iFp_n49UG4J7aSN3ZpDADajH6OVZAA/s1200/WhatsApp%20Image%202026-12-09%20at%2011.24.56%20PM%20(2).jpeg"
+              alt="HSRHM Gallery 2"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <span class="absolute inset-0 bg-tealDark/0 group-hover:bg-tealDark/20 transition-colors flex items-center justify-center">
+              <i class="fa-solid fa-magnifying-glass-plus text-white text-xl opacity-0 group-hover:opacity-100 transition-opacity"></i>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onclick="openLightbox(2)"
+            aria-label="Gallery image 3"
+            class="group relative aspect-4/3 rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 shadow-xs cursor-pointer focus:outline-none focus:ring-2 focus:ring-tealPrimary"
+          >
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2-Vmaeebsx2AngF8foJmj-QpIMfwdv9wRx6t9rgNse-gGwQmOmYZOkO2goYPSaxsMA5ko-Z3n5lMCRg9l-PijK4ELOYlrUZHSquqoeZXtuTh_pnLWxEW-3uZuyc-BGSJHfqQKCZ2L-YbUDYFD47E2GN9YTKVee7UHcHDaP-cSCHNCr6lUlJEylvZc44U/s1200/WhatsApp%20Image%202026-12-09%20at%2011.24.56%20PM%20(3)%20-%20Copy.jpeg"
+              alt="HSRHM Gallery 3"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <span class="absolute inset-0 bg-tealDark/0 group-hover:bg-tealDark/20 transition-colors flex items-center justify-center">
+              <i class="fa-solid fa-magnifying-glass-plus text-white text-xl opacity-0 group-hover:opacity-100 transition-opacity"></i>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onclick="openLightbox(3)"
+            aria-label="Gallery image 4"
+            class="group relative aspect-4/3 rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 shadow-xs cursor-pointer focus:outline-none focus:ring-2 focus:ring-tealPrimary"
+          >
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwCyPv8_PEtIRqUQLDtgwNKkotmbkOpG8GolU5cjKW91hIxfv6TmRVuPdSaftdOxbWbGxC2pNQzTTJucIYrzq2AzFIdbih_eNRX133Ga5Du_u00Rr8OVmhJ_2ByFGoF_gW3Db0FIV472YpEEp2ynSe7bP5N2IOpANX_C8PNlphsFB4d2ZxOPF406djUYY/s1200/WhatsApp%20Image%202026-12-09%20at%2011.24.56%20PM%20(4)%20-%20Copy.jpeg"
+              alt="HSRHM Gallery 4"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <span class="absolute inset-0 bg-tealDark/0 group-hover:bg-tealDark/20 transition-colors flex items-center justify-center">
+              <i class="fa-solid fa-magnifying-glass-plus text-white text-xl opacity-0 group-hover:opacity-100 transition-opacity"></i>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onclick="openLightbox(4)"
+            aria-label="Gallery image 5"
+            class="col-span-2 md:col-span-1 group relative aspect-4/3 rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 shadow-xs cursor-pointer focus:outline-none focus:ring-2 focus:ring-tealPrimary"
+          >
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsCSPkufKnAe6fHTsx2jARP6amCmzS4D1uXwcKuWvkJOgCPxBpmKbvgQ70iCBhZuptuZ9MzFQOa0h3N2js-qY0j21yULmGksvfYkMoROrKQMqdJmLQnhpA44Ls7o3LAzqcRIBEoNH5x2suaYkyDaoTAzhiPiA3AaB3mhZmpX-4GC98goDJG8Crvxmi9Lc/s1200/WhatsApp%20Image%202026-12-09%20at%2011.24.56%20PM.jpeg"
+              alt="HSRHM Gallery 5"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <span class="absolute inset-0 bg-tealDark/0 group-hover:bg-tealDark/20 transition-colors flex items-center justify-center">
+              <i class="fa-solid fa-magnifying-glass-plus text-white text-xl opacity-0 group-hover:opacity-100 transition-opacity"></i>
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 8. CONTACT SECTION (#contact) ==================== -->
+  <section id="contact" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-t border-slate-200/80 reveal-item">
+    <div class="max-w-5xl mx-auto">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 bg-tealPrimary/10 text-tealPrimary px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-3">
+          <i class="fa-solid fa-location-dot"></i>
+          <span data-bn="যোগাযোগ ও অবস্থান" data-en="Contact & Location">যোগাযোগ ও অবস্থান</span>
+        </div>
+        <h2
+          class="text-2xl sm:text-3xl font-bold text-inkDark"
+          data-bn="আমাদের সাথে যোগাযোগ করুন"
+          data-en="Get in Touch With Us"
+        >
+          আমাদের সাথে যোগাযোগ করুন
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Contact Info Card & Google Maps -->
+        <div class="lg:col-span-6 bg-surfaceSoft rounded-2xl border border-slate-200 p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            
+            <!-- Full Address -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-tealPrimary text-white flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-map-pin"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-inkDark text-sm mb-0.5" data-bn="পূর্ণ ঠিকানা" data-en="Full Address">পূর্ণ ঠিকানা</h3>
+                <p
+                  class="text-inkMuted text-sm leading-relaxed"
+                  data-bn="গ্রাম: আলীনগর, ডাকঘর: ইসলামগঞ্জ বাজার, ১নং জালালাবাদ ইউনিয়ন, সিলেট সদর, সিলেট-৩১০০, বাংলাদেশ"
+                  data-en="Village: Alinagar, Post Office: Islamgonj Bazar, 1 No. Jalalabad Union, Sylhet Sadar, Sylhet-3100, Bangladesh"
+                >
+                  গ্রাম: আলীনগর, ডাকঘর: ইসলামগঞ্জ বাজার, ১নং জালালাবাদ ইউনিয়ন, সিলেট সদর, সিলেট-৩১০০, বাংলাদেশ
+                </p>
+              </div>
+            </div>
+
+            <!-- Operating Hours -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-oliveAccent text-inkDark flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-inkDark text-sm mb-0.5" data-bn="কার্যক্রম ও সময়সূচি" data-en="Operating Hours">কার্যক্রম ও সময়সূচি</h3>
+                <p
+                  class="text-inkMuted text-sm leading-relaxed"
+                  data-bn="সকাল ৯:০০ – বিকাল ৩:০০ • সাপ্তাহিক ছুটি: শুক্রবার"
+                  data-en="9:00 AM – 3:00 PM • Weekly Holiday: Friday"
+                >
+                  সকাল ৯:০০ – বিকাল ৩:০০ • সাপ্তাহিক ছুটি: শুক্রবার
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone & Email -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+              <a href="tel:+8801724798902" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-slate-200 hover:border-tealPrimary transition-colors">
+                <div class="w-9 h-9 rounded-lg bg-tealPrimary/10 text-tealPrimary flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="min-w-0">
+                  <span class="block text-xs text-inkMuted" data-bn="ফোন নম্বর" data-en="Phone">ফোন নম্বর</span>
+                  <span class="block text-sm font-bold text-inkDark truncate">+8801724798902</span>
+                </div>
+              </a>
+
+              <a href="mailto:info.hsrhm@gmail.com" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-slate-200 hover:border-tealPrimary transition-colors">
+                <div class="w-9 h-9 rounded-lg bg-tealPrimary/10 text-tealPrimary flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="min-w-0">
+                  <span class="block text-xs text-inkMuted" data-bn="ইমেইল" data-en="Email">ইমেইল</span>
+                  <span class="block text-sm font-bold text-inkDark truncate">info.hsrhm@gmail.com</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Facebook & LinkedIn Buttons -->
+            <div class="flex items-center gap-3 pt-1">
+              <a
+                href="https://www.facebook.com/share/1CmFQ4M5xJ/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-tealPrimary hover:text-tealPrimary text-sm font-semibold text-inkDark transition-colors"
+              >
+                <i class="fa-brands fa-facebook text-tealPrimary"></i>
+                <span>Facebook</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/hsrhm/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-tealPrimary hover:text-tealPrimary text-sm font-semibold text-inkDark transition-colors"
+              >
+                <i class="fa-brands fa-linkedin text-tealPrimary"></i>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Google Maps + Direct Button -->
+          <div class="space-y-2.5 pt-2">
+            <div class="rounded-xl overflow-hidden border border-slate-200 h-48 bg-slate-200">
+              <iframe
+                title="Hazrat Shahjalal Rah. Hafizia Madrasah Map"
+                src="https://maps.google.com/maps?q=XP56%2BXP,%20Raysontus%20Pur,%20Sylhet&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <a
+              href="https://maps.app.goo.gl/gtiqHNVPNccKd8QZ8?g_st=ic"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-tealPrimary hover:bg-tealDark text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors"
+            >
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span>Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Online Message Form (Name, Phone, Email, Subject, Message -> Clean CRLF Auto-Fill) -->
+        <div class="lg:col-span-6 bg-surfaceSoft rounded-2xl border border-slate-200 p-6 sm:p-7">
+          <h3 class="text-xl font-bold text-inkDark mb-1" data-bn="অনলাইনে বার্তা পাঠান" data-en="Send an Online Message">
+            অনলাইনে বার্তা পাঠান
+          </h3>
+          <p
+            class="text-sm text-inkMuted mb-5"
+            data-bn="নিচের তথ্যগুলো পূরণ করে বার্তা পাঠান বাটনে ক্লিক করলে আপনার জিমেইল/ইমেইল অ্যাপ স্বয়ংক্রিয়ভাবে প্রস্তুত হয়ে যাবে।"
+            data-en="Complete the fields below and click Send Message to prepare your Gmail/email app automatically."
+          >
+            নিচের তথ্যগুলো পূরণ করে বার্তা পাঠান বাটনে ক্লিক করলে আপনার জিমেইল/ইমেইল অ্যাপ স্বয়ংক্রিয়ভাবে প্রস্তুত হয়ে যাবে।
+          </p>
+
+          <form id="hsrhm-contact-form" onsubmit="handleContactSubmit(event)" novalidate class="space-y-4">
+            <div>
+              <label for="sender-name" class="block text-sm font-semibold text-inkDark mb-1" data-bn="পূর্ণ নাম *" data-en="Full Name *">
+                পূর্ণ নাম *
+              </label>
+              <input
+                type="text"
+                id="sender-name"
+                required
+                placeholder="আপনার পূর্ণ নাম লিখুন"
+                data-bn-placeholder="আপনার পূর্ণ নাম লিখুন"
+                data-en-placeholder="Enter your full name"
+                class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-inkDark text-sm focus:outline-none focus:border-tealPrimary focus:ring-2 focus:ring-tealPrimary/20"
+              />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label for="sender-phone" class="block text-sm font-semibold text-inkDark mb-1" data-bn="ফোন নম্বর *" data-en="Phone Number *">
+                  ফোন নম্বর *
+                </label>
+                <input
+                  type="tel"
+                  id="sender-phone"
+                  required
+                  placeholder="+880 1XXX-XXXXXX"
+                  data-bn-placeholder="+880 1XXX-XXXXXX"
+                  data-en-placeholder="+880 1XXX-XXXXXX"
+                  class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-inkDark text-sm focus:outline-none focus:border-tealPrimary focus:ring-2 focus:ring-tealPrimary/20"
+                />
+              </div>
+
+              <div>
+                <label for="sender-email" class="block text-sm font-semibold text-inkDark mb-1" data-bn="ইমেইল ঠিকানা" data-en="Email Address">
+                  ইমেইল ঠিকানা
+                </label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  placeholder="example@email.com"
+                  data-bn-placeholder="example@email.com"
+                  data-en-placeholder="example@email.com"
+                  class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-inkDark text-sm focus:outline-none focus:border-tealPrimary focus:ring-2 focus:ring-tealPrimary/20"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="sender-subject" class="block text-sm font-semibold text-inkDark mb-1" data-bn="বিষয় (Subject)" data-en="Subject">
+                বিষয় (Subject)
+              </label>
+              <input
+                type="text"
+                id="sender-subject"
+                placeholder="বার্তার বিষয় লিখুন (যেমন: ভর্তি তথ্য)"
+                data-bn-placeholder="বার্তার বিষয় লিখুন (যেমন: ভর্তি তথ্য)"
+                data-en-placeholder="Enter message subject (e.g., Admission Inquiry)"
+                class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-inkDark text-sm focus:outline-none focus:border-tealPrimary focus:ring-2 focus:ring-tealPrimary/20"
+              />
+            </div>
+
+            <div>
+              <label for="sender-message" class="block text-sm font-semibold text-inkDark mb-1" data-bn="বার্তা *" data-en="Message *">
+                বার্তা *
+              </label>
+              <textarea
+                id="sender-message"
+                rows="4"
+                required
+                placeholder="আপনার বার্তাটি বিস্তারিত লিখুন..."
+                data-bn-placeholder="আপনার বার্তাটি বিস্তারিত লিখুন..."
+                data-en-placeholder="Write your message here..."
+                class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-inkDark text-sm focus:outline-none focus:border-tealPrimary focus:ring-2 focus:ring-tealPrimary/20 resize-y"
+              ></textarea>
+            </div>
+
+            <!-- Inline Feedback Box -->
+            <div id="form-feedback" class="hidden rounded-xl px-4 py-3 text-sm font-medium" role="status" aria-live="polite"></div>
+
+            <button
+              type="submit"
+              class="w-full inline-flex items-center justify-center gap-2 bg-tealPrimary hover:bg-tealDark text-white font-bold py-3.5 px-6 rounded-xl transition-colors shadow-xs cursor-pointer"
+            >
+              <i class="fa-solid fa-paper-plane"></i>
+              <span data-bn="বার্তা পাঠান" data-en="Send Message">বার্তা পাঠান</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIM FOOTER (#075565) ==================== -->
+  <footer class="bg-tealDark text-white pt-10 pb-8 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto">
+      
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-white/15">
+        
+        <!-- Enlarged Zoomed Logo + Institutional Name -->
+        <div class="flex items-center gap-3.5">
+          <div class="hsrhm-footer-logo">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_bV2CQmKMGczGnZP4NpURnlmLXpkKhGABjZvRO-QaP6HeYfpMh5eEe8KL0BtkwEjhTtaffDXU-QYvcBK5ozjxxxIS__rLFnxYvRrIHaHPfC2rwTe-35Yi2dPMbCz8AWUMbLOx-odCrV39VbEhlZi_HjdyVMmYqFrJ8lFfMbeRDgn5gCTyvHjIlYTwPmI/s320/Hsrhm_logo_86u65.jpeg"
+              alt="HSRHM Logo"
+              referrerpolicy="no-referrer"
+              class="hsrhm-logo-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="hidden w-full h-full bg-tealPrimary text-white items-center justify-center font-bold text-xs">
+              HSRHM
+            </div>
+          </div>
+          <div>
+            <div
+              class="font-bold text-base sm:text-lg leading-snug text-white"
+              data-bn="হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা"
+              data-en="Hazrat Shahjalal Rah. Hafizia Madrasah"
+            >
+              হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা
+            </div>
+            <div class="text-xs sm:text-sm text-oliveAccent font-medium" data-bn="আলীনগর, সিলেট সদর" data-en="Alinagar, Sylhet Sadar">
+              আলীনগর, সিলেট সদর
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Navigation Links + ERP Login Link -->
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/85">
+          <a href="#home" class="hover:text-oliveAccent transition-colors" data-bn="হোম" data-en="Home">হোম</a>
+          <a href="#about" class="hover:text-oliveAccent transition-colors" data-bn="পরিচিতি" data-en="About">পরিচিতি</a>
+          <a href="#education" class="hover:text-oliveAccent transition-colors" data-bn="শিক্ষা" data-en="Education">শিক্ষা</a>
+          <a href="#teachers" class="hover:text-oliveAccent transition-colors" data-bn="শিক্ষক" data-en="Teachers">শিক্ষক</a>
+          <a href="#notice" class="hover:text-oliveAccent transition-colors" data-bn="নোটিশ" data-en="Notice">নোটিশ</a>
+          <a href="#gallery" class="hover:text-oliveAccent transition-colors" data-bn="গ্যালারি" data-en="Gallery">গ্যালারি</a>
+          <a href="#contact" class="hover:text-oliveAccent transition-colors" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
+          <a href="https://erp-hsrhm.vercel.app" target="_blank" rel="noopener noreferrer" class="text-oliveAccent hover:underline font-semibold inline-flex items-center gap-1">
+            <i class="fa-solid fa-lock text-xs"></i>
+            <span data-bn="অ্যাডমিন / ERP লগইন" data-en="Admin / ERP Login">অ্যাডমিন / ERP লগইন</span>
+          </a>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="flex items-center gap-2.5">
+          <a
+            href="https://www.facebook.com/share/1CmFQ4M5xJ/?mibextid=wwXIfr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            class="w-9 h-9 rounded-xl bg-white/10 hover:bg-oliveAccent hover:text-inkDark flex items-center justify-center transition-colors"
+          >
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/company/hsrhm/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            class="w-9 h-9 rounded-xl bg-white/10 hover:bg-oliveAccent hover:text-inkDark flex items-center justify-center transition-colors"
+          >
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright & Developer Credit -->
+      <div class="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-white/75 pr-12 sm:pr-0">
+        <p data-bn="© ২০২৬ হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত। • v2.3.4" data-en="© 2026 Hazrat Shahjalal Rah. Hafizia Madrasah. All rights reserved. • v2.3.4">
+          © ২০২৬ হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত। • v2.3.4
+        </p>
+        <p class="sm:text-right">
+          Developed by <span class="text-white font-semibold">Nazmul Hussain</span> | IT Administration (HSRHM) |
+          <a href="mailto:nazhussain.info@gmail.com" class="text-oliveAccent hover:underline">nazhussain.info@gmail.com</a>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING BACK-TO-TOP ('↑') BUTTON ==================== -->
+  <button
+    type="button"
+    id="backToTop"
+    onclick="scrollToTop()"
+    aria-label="Back to Top"
+    title="উপরে যান / Back to Top"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- ==================== GALLERY LIGHTBOX MODAL (NO CAPTIONS, TOUCH SWIPE SUPPORT) ==================== -->
+  <div
+    id="gallery-lightbox"
+    onclick="closeLightboxOnBackdrop(event)"
+    class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-xs items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+  >
+    <button
+      type="button"
+      onclick="closeLightbox()"
+      aria-label="Close Lightbox"
+      class="absolute top-4 right-4 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center text-xl cursor-pointer"
+    >
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <button
+      type="button"
+      onclick="navigateLightbox(-1)"
+      aria-label="Previous Photo"
+      class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center text-lg cursor-pointer"
+    >
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <img
+      id="lightbox-image"
+      src=""
+      alt="Gallery Enlarged Image"
+      referrerpolicy="no-referrer"
+      class="max-h-[82vh] max-w-[88vw] rounded-2xl border-2 border-white/20 shadow-2xl object-contain select-none"
+    />
+
+    <button
+      type="button"
+      onclick="navigateLightbox(1)"
+      aria-label="Next Photo"
+      class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center text-lg cursor-pointer"
+    >
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- ==================== JAVASCRIPT INTERACTIVITY ==================== -->
+  <script>
+    // 1. Bilingual Language Switcher with localStorage Persistence (Default: Bengali)
+    let currentLang = 'bn';
+
+    function setLanguage(lang) {
+      currentLang = (lang === 'en') ? 'en' : 'bn';
+      document.documentElement.lang = currentLang;
+
+      // Update browser tab title cleanly for the active language
+      document.title = currentLang === 'bn'
+        ? 'হযরত শাহজালাল রহ. হাফিজিয়া মাদ্রাসা | Hazrat Shahjalal Rah. Hafizia Madrasah'
+        : 'Hazrat Shahjalal Rah. Hafizia Madrasah (HSRHM)';
+
+      try {
+        localStorage.setItem('hsrhm-lang', currentLang);
+      } catch (e) {}
+
+      const btnBn = document.getElementById('btn-lang-bn');
+      const btnEn = document.getElementById('btn-lang-en');
+
+      if (currentLang === 'bn') {
+        btnBn.className = 'px-2 sm:px-2.5 py-1 rounded-full text-xs font-semibold bg-tealPrimary text-white transition-all cursor-pointer';
+        btnEn.className = 'px-2 sm:px-2.5 py-1 rounded-full text-xs font-semibold text-inkMuted hover:text-inkDark transition-all cursor-pointer';
+      } else {
+        btnEn.className = 'px-2 sm:px-2.5 py-1 rounded-full text-xs font-semibold bg-tealPrimary text-white transition-all cursor-pointer';
+        btnBn.className = 'px-2 sm:px-2.5 py-1 rounded-full text-xs font-semibold text-inkMuted hover:text-inkDark transition-all cursor-pointer';
+      }
+
+      document.querySelectorAll('[data-bn][data-en]').forEach((el) => {
+        el.textContent = el.getAttribute(`data-${currentLang}`);
+      });
+
+      document.querySelectorAll('[data-bn-placeholder][data-en-placeholder]').forEach((el) => {
+        el.setAttribute('placeholder', el.getAttribute(`data-${currentLang}-placeholder`));
+      });
+    }
+
+    // 2. Mobile Drawer Navigation (Auto-closes when tapping outside)
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      const icon = document.getElementById('mobile-menu-icon');
+      const isHidden = drawer.classList.contains('hidden');
+
+      if (isHidden) {
+        drawer.classList.remove('hidden');
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark');
+      } else {
+        drawer.classList.add('hidden');
+        icon.classList.remove('fa-xmark');
+        icon.classList.add('fa-bars');
+      }
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      const icon = document.getElementById('mobile-menu-icon');
+      if (!drawer || drawer.classList.contains('hidden')) return;
+      drawer.classList.add('hidden');
+      icon.classList.remove('fa-xmark');
+      icon.classList.add('fa-bars');
+    }
+
+    document.addEventListener('click', (event) => {
+      const header = document.getElementById('site-header');
+      if (header && !header.contains(event.target)) {
+        closeMobileMenu();
+      }
+    });
+
+    // 3. Floating Back-to-Top ('↑') Button Controller
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    window.addEventListener('scroll', () => {
+      const backBtn = document.getElementById('backToTop');
+      if (!backBtn) return;
+      if (window.scrollY > 280) {
+        backBtn.classList.add('show');
+      } else {
+        backBtn.classList.remove('show');
+      }
+    }, { passive: true });
+
+    // 4. Gallery Lightbox Viewer (High-Res /s1200/ + Touch Swipe Support)
+    const galleryImages = [
+      'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw-OraDypWSo2pDoFqJ7xEbZ3Xry1pL31LjGzr2I9i79FnR7rYyippfwAHzVgnmqkwfGt3a0iMR9jGYWZFad2-FhN_Gjt8sB4_KfYOSHUQN9oxWIO0vo_-JP7nymqRHjEzIxOwW16m_qaeqa4UBiaH_JmlQan8YBvyDkSXltvL_A9JW2ZYbKVi_mqtTbo/s1200/hsrhm%20(2).jpeg',
+      'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA7DwpXzdGNcHYrlePY1dPQBF9ZrUtbwiIdyg7n31uA5JUKWaGj5gvu-8KEWSOREet4fWUHq2lG0WYrFP_L1XKOwxkgVRVzkNzlflSrWAcqajfXTeHEYG_W9GrwyI3iqsEwXTLeujKpu7QhXuOvZ_yMNkHWtdN2iFp_n49UG4J7aSN3ZpDADajH6OVZAA/s1200/WhatsApp%20Image%202026-12-09%20at%2011.24.56%20PM%20(2).jpeg',
+      'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2-Vmaeebsx2AngF8foJmj-QpIMfwdv9wRx6t9rgNse-gGwQmOmYZOkO2goYPSaxsMA5ko-Z3n5lMCRg9l-PijK4ELOYlrUZHSquqoeZXtuTh_pnLWxEW-3uZuyc-BGSJHfqQKCZ2L-YbUDYFD47E2GN9YTKVee7UHcHDaP-cSCHNCr6lUlJEylvZc44U/s1200/WhatsApp%20Image%202026-12-09%20at%2011.24.56%20PM%20(3)%20-%20Copy.jpeg',
+      'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwCyPv8_PEtIRqUQLDtgwNKkotmbkOpG8GolU5cjKW91hIxfv6TmRVuPdSaftdOxbWbGxC2pNQzTTJucIYrzq2AzFIdbih_eNRX133Ga5Du_u00Rr8OVmhJ_2ByFGoF_gW3Db0FIV472YpEEp2ynSe7bP5N2IOpANX_C8PNlphsFB4d2ZxOPF406djUYY/s1200/WhatsApp%20Image%202026-12-09%20at%2011.24.56%20PM%20(4)%20-%20Copy.jpeg',
+      'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsCSPkufKnAe6fHTsx2jARP6amCmzS4D1uXwcKuWvkJOgCPxBpmKbvgQ70iCBhZuptuZ9MzFQOa0h3N2js-qY0j21yULmGksvfYkMoROrKQMqdJmLQnhpA44Ls7o3LAzqcRIBEoNH5x2suaYkyDaoTAzhiPiA3AaB3mhZmpX-4GC98goDJG8Crvxmi9Lc/s1200/WhatsApp%20Image%202026-12-09%20at%2011.24.56%20PM.jpeg'
+    ];
+    let currentImageIndex = 0;
+    let touchStartX = 0;
+
+    function openLightbox(index) {
+      currentImageIndex = index;
+      const modal = document.getElementById('gallery-lightbox');
+      const img = document.getElementById('lightbox-image');
+      img.src = galleryImages[currentImageIndex];
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('gallery-lightbox');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function closeLightboxOnBackdrop(event) {
+      if (event.target.id === 'gallery-lightbox') {
+        closeLightbox();
+      }
+    }
+
+    function navigateLightbox(step) {
+      currentImageIndex = (currentImageIndex + step + galleryImages.length) % galleryImages.length;
+      document.getElementById('lightbox-image').src = galleryImages[currentImageIndex];
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('gallery-lightbox');
+      if (!modal.classList.contains('hidden')) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') navigateLightbox(1);
+        if (e.key === 'ArrowLeft') navigateLightbox(-1);
+      }
+    });
+
+    const lightboxModal = document.getElementById('gallery-lightbox');
+    if (lightboxModal) {
+      lightboxModal.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+
+      lightboxModal.addEventListener('touchend', (e) => {
+        const touchEndX = e.changedTouches[0].screenX;
+        const deltaX = touchEndX - touchStartX;
+        if (Math.abs(deltaX) > 45) {
+          navigateLightbox(deltaX < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+    }
+
+    // 5. Copy Institutional Email Helper (Uses execCommand for universal iFrame/mobile support)
+    function copyInstitutionalEmail(btnEl) {
+      const emailText = 'info.hsrhm@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = emailText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      tempInput.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+      } catch (err) {}
+      document.body.removeChild(tempInput);
+
+      if (btnEl) {
+        const originalHtml = btnEl.innerHTML;
+        btnEl.innerHTML = currentLang === 'bn'
+          ? '<i class="fa-solid fa-check"></i> কপি হয়েছে!'
+          : '<i class="fa-solid fa-check"></i> Copied!';
+        setTimeout(() => {
+          btnEl.innerHTML = originalHtml;
+        }, 2200);
+      }
+    }
+
+    // 6. Online Contact Form -> iOS/Android/Desktop Pre-filled Mail with CRLF (\r\n) Line Breaks
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const phone = document.getElementById('sender-phone').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const customSubject = document.getElementById('sender-subject').value.trim();
+      const message = document.getElementById('sender-message').value.trim();
+      const feedback = document.getElementById('form-feedback');
+
+      if (!name || !phone || !message) {
+        feedback.className = 'rounded-xl px-4 py-3 text-sm font-medium bg-red-50 border border-red-200 text-red-700 block';
+        feedback.textContent = currentLang === 'bn'
+          ? 'অনুগ্রহ করে পূর্ণ নাম, ফোন নম্বর এবং বার্তা ঘরগুলো পূরণ করুন।'
+          : 'Please fill in your Full Name, Phone Number, and Message.';
+        return;
+      }
+
+      const toAddr = 'info.hsrhm@gmail.com';
+      const subjectText = customSubject || `HSRHM Website Inquiry — ${name}`;
+
+      // CRITICAL: Use \r\n (CRLF -> %0D%0A) so Apple Mail on iOS preserves separate lines cleanly
+      const bodyLines = [
+        `Name: ${name}`,
+        `Phone: ${phone}`
+      ];
+      if (email) {
+        bodyLines.push(`Email: ${email}`);
+      }
+      bodyLines.push('', 'Message:', message);
+      const bodyText = bodyLines.join('\r\n');
+
+      const encodedTo = encodeURIComponent(toAddr);
+      const encodedSubject = encodeURIComponent(subjectText);
+      const encodedBody = encodeURIComponent(bodyText);
+
+      const mailtoUrl = `mailto:${toAddr}?subject=${encodedSubject}&body=${encodedBody}`;
+      const gmailWebUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodedTo}&su=${encodedSubject}&body=${encodedBody}`;
+
+      const statusMsg = currentLang === 'bn'
+        ? 'আপনার ইমেইল অ্যাপ প্রস্তুত করা হয়েছে। অ্যাপ ওপেন না হলে নিচের বাটন ব্যবহার করুন:'
+        : 'Your email app has been prepared. If it did not open automatically, use the options below:';
+
+      const gmailBtnLabel = currentLang === 'bn' ? 'Gmail Web-এ খুলুন' : 'Open Gmail Web';
+      const copyBtnLabel = currentLang === 'bn' ? 'ইমেইল কপি করুন' : 'Copy Email';
+
+      feedback.className = 'rounded-xl px-4 py-3.5 text-sm font-medium bg-tealPrimary/10 border border-tealPrimary/30 text-tealDark block space-y-2.5';
+      feedback.innerHTML = `
+        <p>${statusMsg}</p>
+        <div class="flex flex-wrap gap-2 pt-0.5">
+          <a href="${gmailWebUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-tealPrimary text-white text-xs font-semibold hover:bg-tealDark transition-colors">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> ${gmailBtnLabel}
+          </a>
+          <button type="button" onclick="copyInstitutionalEmail(this)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-inkDark text-xs font-semibold hover:border-tealPrimary transition-colors cursor-pointer">
+            <i class="fa-regular fa-copy"></i> ${copyBtnLabel}
+          </button>
+        </div>
+      `;
+
+      const ua = navigator.userAgent || '';
+      const isAndroid = /Android/i.test(ua);
+      const isIOS = /iPhone|iPad|iPod/i.test(ua);
+
+      if (isAndroid) {
+        const gmailIntent = `intent://compose?to=${encodedTo}&subject=${encodedSubject}&body=${encodedBody}#Intent;scheme=mailto;package=com.google.android.gm;end`;
+        window.location.href = gmailIntent;
+        setTimeout(() => {
+          window.location.href = mailtoUrl;
+        }, 500);
+      } else if (isIOS) {
+        window.location.href = mailtoUrl;
+      } else {
+        // Desktop browsers: Open pre-filled Gmail Web compose directly in a new tab
+        window.open(gmailWebUrl, '_blank', 'noopener,noreferrer');
+      }
+    }
+
+    // 7. Scroll Reveal Observer, Saved Language Init & Force Scroll-to-Top on Refresh
+    document.addEventListener('DOMContentLoaded', () => {
+      if (!window.location.hash) {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      }
+
+      let savedLang = 'bn';
+      try {
+        savedLang = localStorage.getItem('hsrhm-lang') || 'bn';
+      } catch (e) {}
+      setLanguage(savedLang);
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal-item').forEach((el) => observer.observe(el));
+    });
+
+    window.addEventListener('load', () => {
+      if (!window.location.hash) {
+        setTimeout(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }), 0);
+      }
+    });
+  </script>
+</body>
+</html>
