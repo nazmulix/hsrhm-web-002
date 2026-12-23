@@ -12,11 +12,11 @@ These references define the visual direction for the HSRHM Official Website.
 - High-quality imagery and consistent components.
 - Fully responsive desktop, tablet and mobile layouts.
 
-## Reference Images
+### Reference Images
 
-- homepage-fullpage.png — Desktop and mobile homepage design.
-- footer-reference.png — Footer design reference.
-- logo-reference.png — Approved institutional logo.
+- homepage-fullpage.jpeg — Desktop and mobile homepage mockup.
+- footer-reference.png — Approved footer design reference.
+- hsrhm logo.jpeg — Approved institutional logo.
 
 ## Implementation Rules
 
